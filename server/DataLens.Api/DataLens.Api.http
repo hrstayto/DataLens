@@ -1,0 +1,11 @@
+@DataLens.Api_HostAddress = http://localhost:5062
+
+GET {{DataLens.Api_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{DataLens.Api_HostAddress}}/ping
+Accept: application/json
+
+###

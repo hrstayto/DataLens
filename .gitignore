@@ -1,0 +1,9 @@
+# .NET build outputs
+**/bin/
+**/obj/
+.vs/
+*.user
+*.suo
+
+# macOS
+.DS_Store
