@@ -1,0 +1,651 @@
+shipment_id,created_date,origin_city,destination_city,carrier,service_level,promised_delivery_date,actual_delivery_date,shipping_cost,package_weight_kg,status
+SHP-00001,2026-03-29,Chicago,Indianapolis,MetroCourier,Express,2026-04-03,2026-04-03,10.24,16.25,Delivered
+SHP-00002,2026-03-29,Detroit,Toronto,NorthStar,Express,2026-03-31,2026-04-01,6.16,15.93,Delivered
+SHP-00003,2026-01-02,Cleveland,Pittsburgh,RapidShip,Express,2026-01-04,2026-01-03,14.61,25.21,Delivered
+SHP-00004,2026-02-19,Cleveland,Pittsburgh,NorthStar,Standard,2026-02-22,2026-02-22,28.95,4.8,Delivered
+SHP-00005,2026-03-30,Cleveland,Pittsburgh,RapidShip,Economy,2026-04-02,2026-04-04,23.86,13.02,Delivered
+SHP-00006,2026-03-05,Detroit,Toronto,RapidShip,Economy,2026-03-07,2026-03-07,43.56,20.65,Delivered
+SHP-00007,2026-01-09,Indianapolis,St. Louis,NorthStar,Standard,2026-01-10,,18.93,18.81,In Transit
+SHP-00008,2026-03-11,Detroit,Cleveland,RapidShip,Economy,2026-03-13,2026-03-14,34.11,24.77,Delivered
+SHP-00009,2026-01-02,Chicago,Indianapolis,NorthStar,Economy,2026-01-06,2026-01-08,29.82,8.46,Delivered
+SHP-00010,2026-02-17,Indianapolis,St. Louis,NorthStar,Economy,2026-02-19,2026-02-20,45.54,9.29,Delivered
+SHP-00011,2026-03-19,Detroit,Toronto,RapidShip,Economy,2026-03-23,2026-03-23,7.53,10.02,Delivered
+SHP-00012,2026-02-18,Detroit,Chicago,RapidShip,Economy,2026-02-23,2026-02-23,43.75,23.29,Delivered
+SHP-00013,2026-03-01,Cleveland,Pittsburgh,MetroCourier,Economy,2026-03-02,2026-03-02,15.04,17.31,Delivered
+SHP-00014,2026-01-16,Indianapolis,St. Louis,RapidShip,Express,2026-01-17,2026-01-17,41.86,15.61,Delivered
+SHP-00015,2026-02-01,Detroit,Chicago,ParcelOne,Standard,2026-02-03,2026-02-05,17.14,26.92,Delivered
+SHP-00016,2026-03-31,Cleveland,Pittsburgh,NorthStar,Standard,2026-04-02,2026-04-02,12.92,19.3,Delivered
+SHP-00017,2026-01-25,Indianapolis,St. Louis,ParcelOne,Standard,2026-01-28,2026-01-30,13.15,10.17,Delivered
+SHP-00018,2026-01-30,Chicago,Indianapolis,NorthStar,Express,2026-01-31,2026-02-02,39.44,21.0,Delivered
+SHP-00019,2026-02-14,Indianapolis,St. Louis,RapidShip,Standard,2026-02-16,2026-02-16,40.82,9.39,Delivered
+SHP-00020,2026-01-12,Detroit,Chicago,RapidShip,Standard,2026-01-13,2026-01-13,28.8,0.61,Delivered
+SHP-00021,2026-02-12,Detroit,Toronto,ParcelOne,Express,2026-02-15,2026-02-15,36.32,1.2,Delivered
+SHP-00022,2026-01-03,Cleveland,Pittsburgh,ParcelOne,Economy,2026-01-07,2026-01-08,45.03,22.53,Delivered
+SHP-00023,2026-02-24,Indianapolis,St. Louis,NorthStar,Economy,2026-02-26,2026-02-26,27.21,26.71,Delivered
+SHP-00024,2026-03-27,Indianapolis,St. Louis,MetroCourier,Standard,2026-03-31,2026-03-31,35.41,7.6,Delivered
+SHP-00025,2026-02-07,Detroit,Toronto,RapidShip,Economy,2026-02-12,2026-02-12,26.13,25.88,Delivered
+SHP-00026,2026-02-03,Indianapolis,St. Louis,ParcelOne,Express,2026-02-05,2026-02-05,43.24,3.39,Delivered
+SHP-00027,2026-03-02,Cleveland,Pittsburgh,MetroCourier,Economy,2026-03-04,2026-03-06,20.53,10.14,Delivered
+SHP-00028,2026-03-20,Chicago,Indianapolis,ParcelOne,Standard,2026-03-23,2026-03-23,38.6,1.71,Delivered
+SHP-00029,2026-01-18,Indianapolis,St. Louis,RapidShip,Standard,2026-01-23,2026-01-23,7.82,3.75,Delivered
+SHP-00030,2026-01-19,Detroit,Toronto,MetroCourier,Standard,2026-01-20,2026-01-20,33.53,25.01,Delivered
+SHP-00031,2026-01-18,Indianapolis,St. Louis,RapidShip,Economy,2026-01-21,2026-01-21,39.63,3.27,Delivered
+SHP-00032,2026-02-28,Detroit,Toronto,NorthStar,Economy,2026-03-02,2026-03-02,30.64,3.7,Delivered
+SHP-00033,2026-01-05,Detroit,Cleveland,RapidShip,Express,2026-01-06,2026-01-07,31.54,9.99,Delivered
+SHP-00034,2026-01-22,Detroit,Cleveland,ParcelOne,Standard,2026-01-27,2026-01-27,43.61,11.71,Delivered
+SHP-00035,2026-01-15,Detroit,Cleveland,ParcelOne,Express,2026-01-17,2026-01-17,18.74,9.98,Delivered
+SHP-00036,2026-03-04,Detroit,Chicago,MetroCourier,Express,2026-03-05,2026-03-05,23.5,27.89,Delivered
+SHP-00037,2026-03-18,Detroit,Toronto,RapidShip,Standard,2026-03-19,2026-03-20,34.9,3.24,Delivered
+SHP-00038,2026-02-17,Detroit,Cleveland,RapidShip,Standard,2026-02-19,2026-02-19,47.92,10.62,Delivered
+SHP-00039,2026-03-04,Chicago,Indianapolis,MetroCourier,Economy,2026-03-05,2026-03-05,29.9,6.59,Delivered
+SHP-00040,2026-02-20,Detroit,Cleveland,ParcelOne,Standard,2026-02-24,2026-02-24,23.88,3.74,Delivered
+SHP-00041,2026-01-30,Chicago,Indianapolis,ParcelOne,Economy,2026-02-03,2026-02-03,39.52,14.36,Delivered
+SHP-00042,2026-02-10,Detroit,Toronto,RapidShip,Express,2026-02-12,2026-02-14,10.02,26.5,Delivered
+SHP-00043,2026-03-22,Detroit,Toronto,RapidShip,Standard,2026-03-26,2026-03-26,7.47,16.57,Delivered
+SHP-00044,2026-03-18,Indianapolis,St. Louis,RapidShip,Economy,2026-03-23,2026-03-23,15.56,15.24,Delivered
+SHP-00045,2026-03-18,Detroit,Cleveland,NorthStar,Economy,2026-03-23,2026-03-23,20.9,20.99,Delivered
+SHP-00046,2026-02-27,Detroit,Chicago,NorthStar,Express,2026-03-03,2026-03-03,31.17,18.3,Delivered
+SHP-00047,2026-03-30,Detroit,Toronto,MetroCourier,Standard,2026-04-03,2026-04-03,16.45,1.75,Delivered
+SHP-00048,2026-03-02,Chicago,Indianapolis,NorthStar,Standard,2026-03-07,2026-03-07,31.72,25.74,Delivered
+SHP-00049,2026-02-16,Indianapolis,St. Louis,RapidShip,Express,2026-02-19,2026-02-20,28.05,10.3,Delivered
+SHP-00050,2026-02-01,Chicago,Indianapolis,RapidShip,Standard,2026-02-02,2026-02-02,17.57,21.1,Delivered
+SHP-00051,2026-02-15,Detroit,Toronto,MetroCourier,Economy,2026-02-18,2026-02-18,7.97,16.38,Delivered
+SHP-00052,2026-01-25,Indianapolis,St. Louis,ParcelOne,Standard,2026-01-28,2026-01-28,35.16,3.21,Delivered
+SHP-00053,2026-01-08,Indianapolis,St. Louis,RapidShip,Express,2026-01-13,2026-01-13,18.05,4.01,Delivered
+SHP-00054,2026-03-02,Detroit,Cleveland,NorthStar,Standard,2026-03-06,,28.8,13.62,In Transit
+SHP-00055,2026-03-03,Indianapolis,St. Louis,RapidShip,Express,2026-03-07,2026-03-06,20.67,19.34,Delivered
+SHP-00056,2026-02-19,Detroit,Chicago,MetroCourier,Express,2026-02-23,2026-02-23,34.69,0.95,Delivered
+SHP-00057,2026-02-22,Detroit,Toronto,RapidShip,Standard,2026-02-25,2026-02-25,27.85,6.24,Delivered
+SHP-00058,2026-01-24,Detroit,Toronto,RapidShip,Economy,2026-01-27,2026-01-27,27.44,1.08,Delivered
+SHP-00059,2026-03-24,Detroit,Toronto,MetroCourier,Express,2026-03-28,2026-03-28,14.53,6.0,Delivered
+SHP-00060,2026-03-20,Detroit,Chicago,RapidShip,Economy,2026-03-22,2026-03-24,18.68,20.8,Delivered
+SHP-00061,2026-01-24,Detroit,Cleveland,RapidShip,Economy,2026-01-25,2026-01-25,32.24,20.52,Delivered
+SHP-00062,2026-02-14,Detroit,Chicago,ParcelOne,Standard,2026-02-16,2026-02-16,11.63,24.71,Delivered
+SHP-00063,2026-03-06,Detroit,Toronto,ParcelOne,Economy,2026-03-10,2026-03-12,16.28,12.17,Delivered
+SHP-00064,2026-01-13,Detroit,Chicago,NorthStar,Economy,2026-01-15,2026-01-14,20.51,0.31,Delivered
+SHP-00065,2026-02-13,Indianapolis,St. Louis,NorthStar,Economy,2026-02-18,2026-02-18,38.96,17.0,Delivered
+SHP-00066,2026-02-20,Cleveland,Pittsburgh,ParcelOne,Standard,2026-02-21,2026-02-21,41.9,9.06,Delivered
+SHP-00067,2026-03-26,Detroit,Toronto,MetroCourier,Economy,2026-03-27,2026-03-27,38.8,19.1,Delivered
+SHP-00068,2026-02-17,Detroit,Chicago,NorthStar,Standard,2026-02-21,2026-02-24,43.98,18.04,Delivered
+SHP-00069,2026-01-15,Cleveland,Pittsburgh,RapidShip,Standard,2026-01-16,2026-01-17,47.07,6.97,Delivered
+SHP-00070,2026-03-23,Detroit,Chicago,ParcelOne,Standard,2026-03-25,2026-03-26,32.59,15.09,Delivered
+SHP-00071,2026-01-22,Detroit,Cleveland,RapidShip,Economy,2026-01-23,2026-01-23,6.65,20.96,Delivered
+SHP-00072,2026-03-17,Detroit,Chicago,NorthStar,Express,2026-03-21,2026-03-21,7.19,22.49,Delivered
+SHP-00073,2026-01-20,Cleveland,Pittsburgh,MetroCourier,Express,2026-01-21,2026-01-21,18.68,7.29,Delivered
+SHP-00074,2026-01-22,Indianapolis,St. Louis,MetroCourier,Express,2026-01-27,2026-01-27,24.41,22.1,Delivered
+SHP-00075,2026-03-03,Chicago,Indianapolis,ParcelOne,Express,2026-03-08,2026-03-08,6.71,17.42,Delivered
+SHP-00076,2026-01-10,Indianapolis,St. Louis,ParcelOne,Economy,2026-01-11,2026-01-13,18.73,23.21,Delivered
+SHP-00077,2026-03-10,Detroit,Chicago,ParcelOne,Economy,2026-03-14,2026-03-14,46.99,8.77,Delivered
+SHP-00078,2026-01-22,Detroit,Toronto,ParcelOne,Economy,2026-01-23,2026-01-26,24.1,20.01,Delivered
+SHP-00079,2026-03-28,Detroit,Chicago,RapidShip,Economy,2026-04-01,2026-04-01,40.75,13.64,Delivered
+SHP-00080,2026-02-25,Detroit,Chicago,RapidShip,Economy,2026-03-01,,42.09,21.1,In Transit
+SHP-00081,2026-01-31,Chicago,Indianapolis,ParcelOne,Express,2026-02-05,2026-02-05,33.78,25.94,Delivered
+SHP-00082,2026-01-15,Cleveland,Pittsburgh,MetroCourier,Express,2026-01-20,2026-01-20,13.16,19.49,Delivered
+SHP-00083,2026-03-28,Indianapolis,St. Louis,ParcelOne,Express,2026-04-02,2026-04-03,46.46,3.55,Delivered
+SHP-00084,2026-01-04,Detroit,Cleveland,NorthStar,Standard,2026-01-07,2026-01-07,37.83,17.15,Delivered
+SHP-00085,2026-02-20,Indianapolis,St. Louis,MetroCourier,Economy,2026-02-21,2026-02-21,35.17,14.49,Delivered
+SHP-00086,2026-02-01,Chicago,Indianapolis,NorthStar,Express,2026-02-03,2026-02-03,26.88,15.18,Delivered
+SHP-00087,2026-02-27,Indianapolis,St. Louis,RapidShip,Standard,2026-03-02,2026-03-02,8.67,19.87,Delivered
+SHP-00088,2026-03-12,Detroit,Toronto,NorthStar,Standard,2026-03-14,2026-03-14,22.2,14.4,Delivered
+SHP-00089,2026-02-19,Detroit,Chicago,ParcelOne,Economy,2026-02-21,,41.91,13.35,In Transit
+SHP-00090,2026-01-13,Detroit,Toronto,MetroCourier,Economy,2026-01-17,,34.35,3.5,In Transit
+SHP-00091,2026-02-11,Detroit,Toronto,ParcelOne,Express,2026-02-14,2026-02-15,47.56,16.35,Delivered
+SHP-00092,2026-01-17,Detroit,Cleveland,RapidShip,Standard,2026-01-19,2026-01-18,26.79,6.19,Delivered
+SHP-00093,2026-01-15,Cleveland,Pittsburgh,NorthStar,Standard,2026-01-18,2026-01-17,19.95,13.55,Delivered
+SHP-00094,2026-02-05,Detroit,Cleveland,NorthStar,Economy,2026-02-09,2026-02-09,45.54,5.46,Delivered
+SHP-00095,2026-03-23,Chicago,Indianapolis,NorthStar,Standard,2026-03-25,2026-03-25,36.11,0.34,Delivered
+SHP-00096,2026-01-20,Detroit,Cleveland,ParcelOne,Economy,2026-01-25,2026-01-25,24.01,27.67,Delivered
+SHP-00097,2026-03-22,Cleveland,Pittsburgh,ParcelOne,Express,2026-03-26,2026-03-27,6.92,1.72,Delivered
+SHP-00098,2026-01-31,Indianapolis,St. Louis,ParcelOne,Express,2026-02-01,2026-02-01,19.66,27.25,Delivered
+SHP-00099,2026-03-30,Detroit,Chicago,NorthStar,Economy,2026-03-31,2026-04-01,23.59,0.91,Delivered
+SHP-00100,2026-03-13,Detroit,Toronto,MetroCourier,Express,2026-03-17,2026-03-18,27.71,17.06,Delivered
+SHP-00101,2026-02-26,Chicago,Indianapolis,NorthStar,Economy,2026-02-28,2026-02-28,42.88,20.17,Delivered
+SHP-00102,2026-03-14,Indianapolis,St. Louis,NorthStar,Standard,2026-03-15,2026-03-16,45.29,16.97,Delivered
+SHP-00103,2026-01-04,Chicago,Indianapolis,ParcelOne,Standard,2026-01-05,2026-01-05,42.85,26.56,Delivered
+SHP-00104,2026-01-11,Chicago,Indianapolis,MetroCourier,Express,2026-01-15,2026-01-15,24.01,2.52,Delivered
+SHP-00105,2026-02-23,Chicago,Indianapolis,RapidShip,Economy,2026-02-28,2026-02-28,14.04,27.79,Delivered
+SHP-00106,2026-02-14,Detroit,Toronto,NorthStar,Economy,2026-02-19,2026-02-19,39.83,11.95,Delivered
+SHP-00107,2026-02-22,Detroit,Toronto,RapidShip,Express,2026-02-27,2026-03-01,9.78,19.72,Delivered
+SHP-00108,2026-02-05,Cleveland,Pittsburgh,NorthStar,Standard,2026-02-10,2026-02-10,23.14,27.2,Delivered
+SHP-00109,2026-03-24,Chicago,Indianapolis,NorthStar,Standard,2026-03-28,2026-03-28,8.09,11.18,Delivered
+SHP-00110,2026-01-10,Indianapolis,St. Louis,MetroCourier,Express,2026-01-15,2026-01-15,10.2,18.68,Delivered
+SHP-00111,2026-03-21,Chicago,Indianapolis,NorthStar,Economy,2026-03-26,2026-03-26,47.62,18.04,Delivered
+SHP-00112,2026-03-28,Indianapolis,St. Louis,RapidShip,Express,2026-04-01,2026-03-31,18.11,23.11,Delivered
+SHP-00113,2026-02-17,Cleveland,Pittsburgh,MetroCourier,Express,2026-02-21,2026-02-21,9.73,26.72,Delivered
+SHP-00114,2026-03-21,Chicago,Indianapolis,MetroCourier,Economy,2026-03-22,2026-03-22,20.34,19.17,Delivered
+SHP-00115,2026-01-14,Detroit,Chicago,NorthStar,Economy,2026-01-18,2026-01-19,13.65,1.65,Delivered
+SHP-00116,2026-01-26,Detroit,Toronto,ParcelOne,Express,2026-01-29,2026-01-29,41.3,26.57,Delivered
+SHP-00117,2026-03-03,Detroit,Cleveland,NorthStar,Express,2026-03-08,2026-03-07,13.0,10.65,Delivered
+SHP-00118,2026-02-09,Indianapolis,St. Louis,ParcelOne,Economy,2026-02-12,2026-02-14,17.24,18.07,Delivered
+SHP-00119,2026-01-26,Detroit,Chicago,ParcelOne,Economy,2026-01-31,2026-01-31,15.11,4.46,Delivered
+SHP-00120,2026-01-15,Indianapolis,St. Louis,ParcelOne,Economy,2026-01-20,2026-01-19,9.66,17.38,Delivered
+SHP-00121,2026-03-01,Detroit,Toronto,MetroCourier,Economy,2026-03-05,2026-03-06,34.78,10.78,Delivered
+SHP-00122,2026-02-09,Detroit,Cleveland,ParcelOne,Economy,2026-02-10,2026-02-10,9.27,26.76,Delivered
+SHP-00123,2026-01-23,Chicago,Indianapolis,MetroCourier,Economy,2026-01-25,2026-01-24,30.24,20.58,Delivered
+SHP-00124,2026-01-25,Detroit,Cleveland,RapidShip,Express,2026-01-26,2026-01-26,16.54,19.7,Delivered
+SHP-00125,2026-03-08,Detroit,Cleveland,RapidShip,Standard,2026-03-10,,17.84,7.06,In Transit
+SHP-00126,2026-02-08,Cleveland,Pittsburgh,ParcelOne,Express,2026-02-12,2026-02-12,29.86,6.47,Delivered
+SHP-00127,2026-01-19,Chicago,Indianapolis,ParcelOne,Economy,2026-01-22,2026-01-24,33.35,8.03,Delivered
+SHP-00128,2026-02-07,Detroit,Cleveland,NorthStar,Economy,2026-02-08,2026-02-08,32.16,27.31,Delivered
+SHP-00129,2026-02-26,Detroit,Cleveland,MetroCourier,Standard,2026-02-28,2026-03-01,15.88,1.67,Delivered
+SHP-00130,2026-01-07,Detroit,Cleveland,NorthStar,Economy,2026-01-11,2026-01-11,35.43,12.86,Delivered
+SHP-00131,2026-02-14,Indianapolis,St. Louis,MetroCourier,Express,2026-02-17,2026-02-17,42.85,2.31,Delivered
+SHP-00132,2026-03-12,Detroit,Chicago,NorthStar,Express,2026-03-17,2026-03-16,35.75,2.56,Delivered
+SHP-00133,2026-03-03,Detroit,Cleveland,ParcelOne,Express,2026-03-05,2026-03-05,30.32,1.99,Delivered
+SHP-00134,2026-03-15,Chicago,Indianapolis,NorthStar,Standard,2026-03-18,2026-03-18,10.53,16.83,Delivered
+SHP-00135,2026-02-26,Indianapolis,St. Louis,NorthStar,Economy,2026-03-01,2026-03-01,20.33,21.02,Delivered
+SHP-00136,2026-02-17,Chicago,Indianapolis,MetroCourier,Express,2026-02-20,2026-02-20,15.54,2.52,Delivered
+SHP-00137,2026-03-09,Cleveland,Pittsburgh,ParcelOne,Standard,2026-03-10,2026-03-12,16.29,14.91,Delivered
+SHP-00138,2026-03-15,Indianapolis,St. Louis,RapidShip,Standard,2026-03-19,2026-03-19,36.17,6.52,Delivered
+SHP-00139,2026-01-05,Indianapolis,St. Louis,RapidShip,Economy,2026-01-08,,34.99,19.86,In Transit
+SHP-00140,2026-02-02,Chicago,Indianapolis,NorthStar,Express,2026-02-07,2026-02-07,45.81,18.12,Delivered
+SHP-00141,2026-03-02,Indianapolis,St. Louis,MetroCourier,Express,2026-03-07,2026-03-10,47.97,17.6,Delivered
+SHP-00142,2026-01-06,Detroit,Toronto,ParcelOne,Economy,2026-01-09,2026-01-11,10.62,8.62,Delivered
+SHP-00143,2026-01-10,Chicago,Indianapolis,MetroCourier,Standard,2026-01-12,2026-01-13,18.77,14.62,Delivered
+SHP-00144,2026-01-03,Detroit,Toronto,MetroCourier,Express,2026-01-04,2026-01-07,14.0,7.73,Delivered
+SHP-00145,2026-01-19,Chicago,Indianapolis,MetroCourier,Express,2026-01-23,2026-01-23,19.93,25.24,Delivered
+SHP-00146,2026-02-24,Detroit,Toronto,ParcelOne,Economy,2026-02-28,2026-02-28,47.21,19.94,Delivered
+SHP-00147,2026-02-23,Detroit,Cleveland,MetroCourier,Standard,2026-02-26,2026-03-01,37.08,21.52,Delivered
+SHP-00148,2026-03-20,Detroit,Cleveland,ParcelOne,Economy,2026-03-23,2026-03-23,31.01,10.48,Delivered
+SHP-00149,2026-03-05,Indianapolis,St. Louis,RapidShip,Standard,2026-03-07,2026-03-09,40.86,8.02,Delivered
+SHP-00150,2026-02-13,Detroit,Cleveland,NorthStar,Standard,2026-02-14,2026-02-14,25.09,9.1,Delivered
+SHP-00151,2026-01-12,Chicago,Indianapolis,ParcelOne,Economy,2026-01-16,2026-01-16,20.62,3.03,Delivered
+SHP-00152,2026-03-01,Detroit,Cleveland,MetroCourier,Express,2026-03-02,2026-03-02,35.23,24.15,Delivered
+SHP-00153,2026-01-28,Indianapolis,St. Louis,ParcelOne,Express,2026-02-01,2026-02-01,6.24,18.19,Delivered
+SHP-00154,2026-01-03,Indianapolis,St. Louis,MetroCourier,Express,2026-01-05,2026-01-05,13.32,1.1,Delivered
+SHP-00155,2026-02-13,Detroit,Cleveland,NorthStar,Economy,2026-02-18,2026-02-18,9.4,11.43,Delivered
+SHP-00156,2026-01-30,Cleveland,Pittsburgh,ParcelOne,Standard,2026-02-04,2026-02-04,18.91,10.38,Delivered
+SHP-00157,2026-02-12,Detroit,Chicago,NorthStar,Economy,2026-02-16,2026-02-16,35.24,24.37,Delivered
+SHP-00158,2026-03-08,Detroit,Toronto,NorthStar,Standard,2026-03-13,2026-03-14,39.13,25.95,Delivered
+SHP-00159,2026-01-29,Indianapolis,St. Louis,ParcelOne,Economy,2026-01-30,2026-01-30,47.86,26.04,Delivered
+SHP-00160,2026-01-17,Detroit,Cleveland,ParcelOne,Standard,2026-01-22,2026-01-22,7.23,5.43,Delivered
+SHP-00161,2026-01-17,Chicago,Indianapolis,NorthStar,Economy,2026-01-21,2026-01-22,18.62,11.06,Delivered
+SHP-00162,2026-03-06,Cleveland,Pittsburgh,ParcelOne,Economy,2026-03-09,2026-03-08,20.19,5.74,Delivered
+SHP-00163,2026-02-27,Indianapolis,St. Louis,RapidShip,Standard,2026-03-02,2026-03-02,15.05,5.0,Delivered
+SHP-00164,2026-01-28,Detroit,Cleveland,MetroCourier,Economy,2026-02-02,2026-02-02,14.37,27.87,Delivered
+SHP-00165,2026-03-18,Cleveland,Pittsburgh,MetroCourier,Standard,2026-03-22,2026-03-22,14.37,7.09,Delivered
+SHP-00166,2026-02-27,Detroit,Cleveland,MetroCourier,Economy,2026-02-28,2026-02-28,21.86,13.72,Delivered
+SHP-00167,2026-02-23,Detroit,Cleveland,NorthStar,Economy,2026-02-26,2026-02-27,43.26,25.45,Delivered
+SHP-00168,2026-03-10,Indianapolis,St. Louis,RapidShip,Standard,2026-03-15,2026-03-15,32.2,4.12,Delivered
+SHP-00169,2026-02-27,Indianapolis,St. Louis,RapidShip,Express,2026-02-28,2026-02-28,39.8,7.4,Delivered
+SHP-00170,2026-03-24,Detroit,Toronto,ParcelOne,Standard,2026-03-29,2026-03-30,23.11,2.09,Delivered
+SHP-00171,2026-01-20,Cleveland,Pittsburgh,MetroCourier,Standard,2026-01-25,2026-01-25,34.67,8.13,Delivered
+SHP-00172,2026-01-12,Detroit,Chicago,ParcelOne,Standard,2026-01-17,2026-01-19,25.7,1.51,Delivered
+SHP-00173,2026-03-26,Detroit,Toronto,MetroCourier,Standard,2026-03-27,2026-03-27,39.52,26.57,Delivered
+SHP-00174,2026-02-10,Detroit,Toronto,ParcelOne,Standard,2026-02-11,2026-02-11,47.54,21.91,Delivered
+SHP-00175,2026-02-23,Cleveland,Pittsburgh,ParcelOne,Economy,2026-02-26,2026-02-26,16.68,5.35,Delivered
+SHP-00176,2026-02-23,Detroit,Toronto,ParcelOne,Standard,2026-02-25,2026-02-25,18.94,20.46,Delivered
+SHP-00177,2026-03-06,Cleveland,Pittsburgh,NorthStar,Economy,2026-03-09,2026-03-09,19.54,17.86,Delivered
+SHP-00178,2026-02-08,Detroit,Toronto,ParcelOne,Economy,2026-02-09,2026-02-09,14.75,0.24,Delivered
+SHP-00179,2026-02-15,Indianapolis,St. Louis,MetroCourier,Economy,2026-02-19,2026-02-19,24.37,17.97,Delivered
+SHP-00180,2026-02-21,Cleveland,Pittsburgh,RapidShip,Standard,2026-02-24,2026-02-24,27.61,23.1,Delivered
+SHP-00181,2026-02-19,Indianapolis,St. Louis,MetroCourier,Standard,2026-02-22,2026-02-22,43.57,6.94,Delivered
+SHP-00182,2026-02-03,Cleveland,Pittsburgh,MetroCourier,Express,2026-02-08,2026-02-08,13.7,12.03,Delivered
+SHP-00183,2026-01-12,Detroit,Toronto,ParcelOne,Express,2026-01-17,2026-01-17,26.78,3.29,Delivered
+SHP-00184,2026-03-30,Detroit,Cleveland,RapidShip,Express,2026-04-04,2026-04-04,42.5,0.61,Delivered
+SHP-00185,2026-02-11,Detroit,Cleveland,ParcelOne,Express,2026-02-13,2026-02-13,9.02,11.01,Delivered
+SHP-00186,2026-01-04,Detroit,Toronto,MetroCourier,Express,2026-01-09,2026-01-09,25.33,2.17,Delivered
+SHP-00187,2026-01-04,Detroit,Cleveland,ParcelOne,Economy,2026-01-05,2026-01-05,9.67,23.08,Delivered
+SHP-00188,2026-02-05,Indianapolis,St. Louis,ParcelOne,Economy,2026-02-10,2026-02-10,46.28,1.41,Delivered
+SHP-00189,2026-02-21,Detroit,Toronto,ParcelOne,Economy,2026-02-26,2026-02-26,13.34,22.93,Delivered
+SHP-00190,2026-01-07,Detroit,Chicago,MetroCourier,Economy,2026-01-12,2026-01-15,9.19,18.49,Delivered
+SHP-00191,2026-01-16,Detroit,Cleveland,RapidShip,Express,2026-01-18,2026-01-18,45.33,19.21,Delivered
+SHP-00192,2026-01-13,Chicago,Indianapolis,ParcelOne,Standard,2026-01-14,2026-01-17,18.99,13.29,Delivered
+SHP-00193,2026-03-07,Cleveland,Pittsburgh,RapidShip,Express,2026-03-11,2026-03-11,27.52,1.4,Delivered
+SHP-00194,2026-02-02,Detroit,Toronto,MetroCourier,Economy,2026-02-05,2026-02-05,17.32,18.24,Delivered
+SHP-00195,2026-02-20,Chicago,Indianapolis,RapidShip,Economy,2026-02-23,2026-02-23,46.4,6.43,Delivered
+SHP-00196,2026-03-27,Cleveland,Pittsburgh,NorthStar,Express,2026-03-30,2026-03-30,24.32,11.7,Delivered
+SHP-00197,2026-02-27,Detroit,Toronto,MetroCourier,Standard,2026-03-04,2026-03-04,25.68,26.89,Delivered
+SHP-00198,2026-01-19,Chicago,Indianapolis,MetroCourier,Express,2026-01-24,2026-01-24,43.76,27.01,Delivered
+SHP-00199,2026-02-07,Chicago,Indianapolis,RapidShip,Economy,2026-02-08,2026-02-11,30.9,11.69,Delivered
+SHP-00200,2026-01-08,Cleveland,Pittsburgh,NorthStar,Economy,2026-01-10,2026-01-11,14.43,17.16,Delivered
+SHP-00201,2026-01-18,Detroit,Chicago,NorthStar,Express,2026-01-19,2026-01-19,32.7,4.24,Delivered
+SHP-00202,2026-01-10,Indianapolis,St. Louis,NorthStar,Standard,2026-01-11,2026-01-11,45.13,21.86,Delivered
+SHP-00203,2026-03-22,Detroit,Cleveland,MetroCourier,Express,2026-03-26,2026-03-26,43.46,14.12,Delivered
+SHP-00204,2026-01-31,Detroit,Toronto,ParcelOne,Standard,2026-02-01,2026-02-01,19.44,0.46,Delivered
+SHP-00205,2026-02-05,Cleveland,Pittsburgh,ParcelOne,Standard,2026-02-09,2026-02-09,40.64,27.97,Delivered
+SHP-00206,2026-01-16,Detroit,Cleveland,MetroCourier,Economy,2026-01-18,2026-01-17,17.6,25.02,Delivered
+SHP-00207,2026-03-01,Cleveland,Pittsburgh,ParcelOne,Standard,2026-03-05,2026-03-05,20.33,14.71,Delivered
+SHP-00208,2026-03-29,Chicago,Indianapolis,NorthStar,Express,2026-04-03,2026-04-03,43.19,13.04,Delivered
+SHP-00209,2026-03-24,Detroit,Chicago,ParcelOne,Economy,2026-03-26,2026-03-25,27.03,11.5,Delivered
+SHP-00210,2026-01-02,Cleveland,Pittsburgh,MetroCourier,Economy,2026-01-04,2026-01-04,43.43,18.26,Delivered
+SHP-00211,2026-02-06,Indianapolis,St. Louis,RapidShip,Economy,2026-02-10,2026-02-11,18.65,1.61,Delivered
+SHP-00212,2026-01-02,Detroit,Toronto,ParcelOne,Standard,2026-01-04,2026-01-07,42.11,2.58,Delivered
+SHP-00213,2026-01-09,Indianapolis,St. Louis,MetroCourier,Express,2026-01-12,2026-01-12,21.65,18.31,Delivered
+SHP-00214,2026-02-25,Detroit,Chicago,NorthStar,Economy,2026-02-28,2026-03-01,26.24,27.49,Delivered
+SHP-00215,2026-01-03,Detroit,Toronto,RapidShip,Standard,2026-01-04,2026-01-04,30.47,15.38,Delivered
+SHP-00216,2026-01-30,Detroit,Chicago,NorthStar,Economy,2026-02-02,2026-02-04,40.31,15.71,Delivered
+SHP-00217,2026-01-14,Detroit,Cleveland,ParcelOne,Express,2026-01-17,2026-01-17,22.32,21.43,Delivered
+SHP-00218,2026-01-13,Detroit,Cleveland,ParcelOne,Standard,2026-01-16,2026-01-16,33.86,26.59,Delivered
+SHP-00219,2026-02-14,Detroit,Chicago,RapidShip,Express,2026-02-17,2026-02-17,34.59,12.32,Delivered
+SHP-00220,2026-03-06,Chicago,Indianapolis,MetroCourier,Express,2026-03-07,2026-03-10,31.56,13.58,Delivered
+SHP-00221,2026-03-16,Detroit,Toronto,NorthStar,Economy,2026-03-20,2026-03-20,11.24,3.7,Delivered
+SHP-00222,2026-01-09,Detroit,Chicago,ParcelOne,Standard,2026-01-10,2026-01-10,40.94,25.34,Delivered
+SHP-00223,2026-02-07,Detroit,Toronto,RapidShip,Economy,2026-02-08,2026-02-08,44.6,13.67,Delivered
+SHP-00224,2026-02-22,Detroit,Toronto,RapidShip,Express,2026-02-24,2026-02-24,15.5,23.21,Delivered
+SHP-00225,2026-02-27,Chicago,Indianapolis,NorthStar,Economy,2026-02-28,2026-02-28,10.39,3.7,Delivered
+SHP-00226,2026-02-07,Detroit,Cleveland,MetroCourier,Express,2026-02-09,2026-02-10,14.62,13.44,Delivered
+SHP-00227,2026-03-17,Detroit,Toronto,ParcelOne,Express,2026-03-18,2026-03-18,43.53,24.82,Delivered
+SHP-00228,2026-03-10,Detroit,Cleveland,MetroCourier,Economy,2026-03-12,2026-03-12,12.13,1.85,Delivered
+SHP-00229,2026-02-25,Detroit,Chicago,ParcelOne,Economy,2026-02-27,2026-02-28,47.46,10.2,Delivered
+SHP-00230,2026-03-31,Chicago,Indianapolis,RapidShip,Standard,2026-04-02,2026-04-02,15.0,26.55,Delivered
+SHP-00231,2026-03-14,Detroit,Toronto,RapidShip,Economy,2026-03-17,2026-03-18,26.11,20.81,Delivered
+SHP-00232,2026-01-31,Detroit,Toronto,RapidShip,Economy,2026-02-02,2026-02-03,29.78,6.26,Delivered
+SHP-00233,2026-01-20,Cleveland,Pittsburgh,MetroCourier,Economy,2026-01-25,2026-01-27,47.32,14.18,Delivered
+SHP-00234,2026-02-11,Cleveland,Pittsburgh,NorthStar,Express,2026-02-13,2026-02-13,29.06,18.72,Delivered
+SHP-00235,2026-02-08,Cleveland,Pittsburgh,MetroCourier,Economy,2026-02-09,2026-02-09,39.33,27.61,Delivered
+SHP-00236,2026-02-12,Detroit,Chicago,MetroCourier,Standard,2026-02-14,2026-02-15,11.5,20.47,Delivered
+SHP-00237,2026-02-17,Chicago,Indianapolis,ParcelOne,Express,2026-02-20,2026-02-21,14.95,15.46,Delivered
+SHP-00238,2026-02-23,Indianapolis,St. Louis,NorthStar,Economy,2026-02-24,2026-02-24,19.44,21.48,Delivered
+SHP-00239,2026-02-19,Indianapolis,St. Louis,NorthStar,Express,2026-02-20,2026-02-20,28.6,13.66,Delivered
+SHP-00240,2026-01-09,Cleveland,Pittsburgh,RapidShip,Economy,2026-01-13,2026-01-14,40.19,1.91,Delivered
+SHP-00241,2026-03-02,Detroit,Toronto,ParcelOne,Economy,2026-03-05,2026-03-05,9.77,2.28,Delivered
+SHP-00242,2026-01-06,Chicago,Indianapolis,NorthStar,Express,2026-01-07,2026-01-07,39.97,25.19,Delivered
+SHP-00243,2026-01-13,Detroit,Chicago,MetroCourier,Economy,2026-01-15,2026-01-15,43.03,11.31,Delivered
+SHP-00244,2026-02-01,Indianapolis,St. Louis,RapidShip,Standard,2026-02-02,2026-02-05,20.38,25.04,Delivered
+SHP-00245,2026-02-04,Detroit,Toronto,NorthStar,Express,2026-02-09,2026-02-09,26.27,6.3,Delivered
+SHP-00246,2026-02-01,Chicago,Indianapolis,RapidShip,Standard,2026-02-04,2026-02-04,37.92,27.15,Delivered
+SHP-00247,2026-01-22,Detroit,Toronto,RapidShip,Standard,2026-01-27,2026-01-27,28.33,7.36,Delivered
+SHP-00248,2026-02-26,Indianapolis,St. Louis,NorthStar,Express,2026-02-27,2026-02-27,8.78,14.35,Delivered
+SHP-00249,2026-01-31,Indianapolis,St. Louis,NorthStar,Standard,2026-02-05,2026-02-05,27.6,25.27,Delivered
+SHP-00250,2026-02-21,Indianapolis,St. Louis,NorthStar,Express,2026-02-22,2026-02-22,35.57,4.37,Delivered
+SHP-00251,2026-01-08,Detroit,Cleveland,NorthStar,Standard,2026-01-13,2026-01-13,9.5,12.92,Delivered
+SHP-00252,2026-02-02,Detroit,Cleveland,RapidShip,Standard,2026-02-03,2026-02-04,6.56,22.72,Delivered
+SHP-00253,2026-02-06,Detroit,Chicago,ParcelOne,Standard,2026-02-11,2026-02-10,47.96,22.36,Delivered
+SHP-00254,2026-03-17,Indianapolis,St. Louis,MetroCourier,Economy,2026-03-20,2026-03-22,18.28,6.44,Delivered
+SHP-00255,2026-02-07,Detroit,Chicago,ParcelOne,Express,2026-02-10,2026-02-10,13.47,23.7,Delivered
+SHP-00256,2026-02-12,Chicago,Indianapolis,RapidShip,Express,2026-02-16,2026-02-16,11.38,3.33,Delivered
+SHP-00257,2026-03-20,Detroit,Toronto,RapidShip,Express,2026-03-24,2026-03-24,17.72,0.92,Delivered
+SHP-00258,2026-01-19,Detroit,Cleveland,RapidShip,Express,2026-01-24,2026-01-24,10.98,18.56,Delivered
+SHP-00259,2026-03-31,Detroit,Cleveland,NorthStar,Standard,2026-04-02,2026-04-03,42.96,17.51,Delivered
+SHP-00260,2026-01-12,Detroit,Toronto,MetroCourier,Express,2026-01-16,2026-01-16,34.92,18.65,Delivered
+SHP-00261,2026-02-01,Detroit,Toronto,ParcelOne,Economy,2026-02-02,2026-02-02,28.76,3.3,Delivered
+SHP-00262,2026-01-30,Chicago,Indianapolis,MetroCourier,Economy,2026-01-31,2026-01-30,6.84,3.88,Delivered
+SHP-00263,2026-03-14,Detroit,Cleveland,MetroCourier,Standard,2026-03-17,2026-03-17,39.97,4.28,Delivered
+SHP-00264,2026-01-22,Indianapolis,St. Louis,MetroCourier,Express,2026-01-25,2026-01-25,26.81,18.82,Delivered
+SHP-00265,2026-01-10,Indianapolis,St. Louis,ParcelOne,Standard,2026-01-14,2026-01-14,18.16,23.43,Delivered
+SHP-00266,2026-03-31,Indianapolis,St. Louis,NorthStar,Express,2026-04-05,2026-04-05,40.16,13.84,Delivered
+SHP-00267,2026-03-19,Detroit,Toronto,ParcelOne,Express,2026-03-20,2026-03-21,14.74,17.62,Delivered
+SHP-00268,2026-01-25,Chicago,Indianapolis,RapidShip,Standard,2026-01-28,2026-01-28,16.28,14.4,Delivered
+SHP-00269,2026-01-13,Detroit,Toronto,RapidShip,Standard,2026-01-17,2026-01-17,33.23,13.93,Delivered
+SHP-00270,2026-03-06,Chicago,Indianapolis,MetroCourier,Economy,2026-03-09,2026-03-11,10.7,10.45,Delivered
+SHP-00271,2026-03-28,Chicago,Indianapolis,RapidShip,Standard,2026-03-31,2026-04-02,22.23,24.84,Delivered
+SHP-00272,2026-03-29,Cleveland,Pittsburgh,MetroCourier,Standard,2026-03-31,2026-03-31,20.95,17.5,Delivered
+SHP-00273,2026-01-02,Cleveland,Pittsburgh,RapidShip,Express,2026-01-05,2026-01-06,17.35,14.38,Delivered
+SHP-00274,2026-03-12,Cleveland,Pittsburgh,RapidShip,Express,2026-03-16,2026-03-16,30.48,4.36,Delivered
+SHP-00275,2026-03-08,Detroit,Cleveland,NorthStar,Economy,2026-03-13,2026-03-13,14.21,22.04,Delivered
+SHP-00276,2026-01-05,Indianapolis,St. Louis,NorthStar,Standard,2026-01-10,2026-01-10,10.23,18.39,Delivered
+SHP-00277,2026-03-24,Indianapolis,St. Louis,RapidShip,Standard,2026-03-26,2026-03-26,25.55,18.09,Delivered
+SHP-00278,2026-02-20,Detroit,Toronto,MetroCourier,Express,2026-02-23,2026-02-23,25.35,15.37,Delivered
+SHP-00279,2026-03-28,Detroit,Cleveland,NorthStar,Economy,2026-03-29,2026-03-29,17.57,17.69,Delivered
+SHP-00280,2026-01-14,Detroit,Cleveland,MetroCourier,Standard,2026-01-16,2026-01-16,22.54,4.58,Delivered
+SHP-00281,2026-03-02,Detroit,Cleveland,MetroCourier,Express,2026-03-07,2026-03-07,14.12,24.56,Delivered
+SHP-00282,2026-02-26,Detroit,Cleveland,RapidShip,Express,2026-03-03,2026-03-03,33.45,13.97,Delivered
+SHP-00283,2026-02-07,Chicago,Indianapolis,RapidShip,Economy,2026-02-09,2026-02-11,46.57,23.73,Delivered
+SHP-00284,2026-03-20,Detroit,Toronto,ParcelOne,Express,2026-03-25,2026-03-25,43.25,17.25,Delivered
+SHP-00285,2026-03-08,Detroit,Chicago,NorthStar,Standard,2026-03-09,2026-03-09,45.87,18.18,Delivered
+SHP-00286,2026-02-06,Detroit,Cleveland,RapidShip,Express,2026-02-09,2026-02-09,20.39,18.98,Delivered
+SHP-00287,2026-02-12,Indianapolis,St. Louis,ParcelOne,Express,2026-02-16,2026-02-16,28.08,13.04,Delivered
+SHP-00288,2026-03-23,Indianapolis,St. Louis,RapidShip,Express,2026-03-28,2026-03-30,19.42,1.26,Delivered
+SHP-00289,2026-03-10,Chicago,Indianapolis,RapidShip,Economy,2026-03-15,2026-03-18,34.8,12.02,Delivered
+SHP-00290,2026-02-21,Detroit,Toronto,RapidShip,Express,2026-02-22,2026-02-25,47.27,4.2,Delivered
+SHP-00291,2026-02-02,Detroit,Chicago,MetroCourier,Standard,2026-02-05,2026-02-07,24.25,14.56,Delivered
+SHP-00292,2026-03-10,Chicago,Indianapolis,NorthStar,Economy,2026-03-11,2026-03-11,6.12,4.65,Delivered
+SHP-00293,2026-03-01,Detroit,Toronto,NorthStar,Express,2026-03-04,2026-03-04,7.17,20.87,Delivered
+SHP-00294,2026-01-22,Chicago,Indianapolis,RapidShip,Economy,2026-01-24,2026-01-24,24.1,16.61,Delivered
+SHP-00295,2026-03-14,Detroit,Toronto,MetroCourier,Economy,2026-03-18,2026-03-18,24.32,12.15,Delivered
+SHP-00296,2026-01-14,Cleveland,Pittsburgh,ParcelOne,Express,2026-01-17,2026-01-17,14.84,20.35,Delivered
+SHP-00297,2026-03-21,Detroit,Toronto,RapidShip,Express,2026-03-22,2026-03-24,8.05,18.52,Delivered
+SHP-00298,2026-01-19,Indianapolis,St. Louis,NorthStar,Standard,2026-01-21,2026-01-23,41.53,15.99,Delivered
+SHP-00299,2026-02-03,Indianapolis,St. Louis,RapidShip,Express,2026-02-08,2026-02-08,12.72,25.34,Delivered
+SHP-00300,2026-02-14,Indianapolis,St. Louis,MetroCourier,Standard,2026-02-18,2026-02-18,34.85,25.45,Delivered
+SHP-00301,2026-03-25,Detroit,Chicago,NorthStar,Express,2026-03-26,2026-03-26,6.58,21.4,Delivered
+SHP-00302,2026-03-04,Detroit,Cleveland,RapidShip,Express,2026-03-08,2026-03-08,11.5,23.11,Delivered
+SHP-00303,2026-02-23,Indianapolis,St. Louis,RapidShip,Economy,2026-02-28,2026-02-28,22.89,9.8,Delivered
+SHP-00304,2026-02-06,Chicago,Indianapolis,MetroCourier,Express,2026-02-11,2026-02-11,18.6,18.46,Delivered
+SHP-00305,2026-03-25,Cleveland,Pittsburgh,RapidShip,Economy,2026-03-30,2026-03-30,10.37,4.65,Delivered
+SHP-00306,2026-02-04,Detroit,Toronto,MetroCourier,Express,2026-02-07,2026-02-08,8.24,17.58,Delivered
+SHP-00307,2026-03-09,Detroit,Cleveland,NorthStar,Standard,2026-03-13,2026-03-13,38.09,0.86,Delivered
+SHP-00308,2026-03-11,Detroit,Cleveland,NorthStar,Economy,2026-03-16,2026-03-17,9.76,3.2,Delivered
+SHP-00309,2026-01-24,Chicago,Indianapolis,ParcelOne,Standard,2026-01-29,2026-01-29,30.08,1.83,Delivered
+SHP-00310,2026-02-24,Detroit,Cleveland,MetroCourier,Standard,2026-02-28,2026-03-02,25.51,26.91,Delivered
+SHP-00311,2026-02-12,Detroit,Chicago,ParcelOne,Express,2026-02-16,2026-02-16,8.51,8.74,Delivered
+SHP-00312,2026-01-02,Detroit,Toronto,ParcelOne,Standard,2026-01-06,2026-01-06,31.95,8.15,Delivered
+SHP-00313,2026-02-12,Cleveland,Pittsburgh,ParcelOne,Standard,2026-02-15,2026-02-15,43.62,2.61,Delivered
+SHP-00314,2026-01-24,Chicago,Indianapolis,NorthStar,Standard,2026-01-28,2026-01-28,21.01,5.94,Delivered
+SHP-00315,2026-02-18,Indianapolis,St. Louis,MetroCourier,Express,2026-02-19,2026-02-20,47.87,26.18,Delivered
+SHP-00316,2026-03-22,Detroit,Cleveland,NorthStar,Economy,2026-03-25,,28.32,24.12,In Transit
+SHP-00317,2026-03-29,Chicago,Indianapolis,MetroCourier,Economy,2026-03-31,2026-03-31,43.53,12.76,Delivered
+SHP-00318,2026-03-01,Detroit,Cleveland,NorthStar,Economy,2026-03-05,2026-03-05,24.52,21.56,Delivered
+SHP-00319,2026-03-23,Detroit,Cleveland,ParcelOne,Standard,2026-03-27,2026-03-27,11.84,0.24,Delivered
+SHP-00320,2026-01-30,Indianapolis,St. Louis,RapidShip,Express,2026-01-31,2026-01-31,40.35,20.69,Delivered
+SHP-00321,2026-02-17,Cleveland,Pittsburgh,MetroCourier,Economy,2026-02-21,2026-02-24,17.29,4.23,Delivered
+SHP-00322,2026-02-12,Chicago,Indianapolis,MetroCourier,Standard,2026-02-13,2026-02-15,20.29,14.94,Delivered
+SHP-00323,2026-01-04,Indianapolis,St. Louis,NorthStar,Economy,2026-01-08,2026-01-08,30.01,23.86,Delivered
+SHP-00324,2026-02-27,Detroit,Toronto,MetroCourier,Economy,2026-02-28,2026-03-01,15.36,27.38,Delivered
+SHP-00325,2026-02-23,Indianapolis,St. Louis,MetroCourier,Economy,2026-02-28,2026-03-01,22.05,6.53,Delivered
+SHP-00326,2026-01-13,Indianapolis,St. Louis,RapidShip,Express,2026-01-14,2026-01-15,47.2,23.78,Delivered
+SHP-00327,2026-02-07,Cleveland,Pittsburgh,NorthStar,Standard,2026-02-11,2026-02-11,25.9,21.54,Delivered
+SHP-00328,2026-01-02,Cleveland,Pittsburgh,RapidShip,Express,2026-01-03,2026-01-05,19.12,24.82,Delivered
+SHP-00329,2026-03-07,Cleveland,Pittsburgh,RapidShip,Standard,2026-03-10,2026-03-10,22.53,0.55,Delivered
+SHP-00330,2026-01-17,Chicago,Indianapolis,ParcelOne,Standard,2026-01-20,2026-01-21,43.47,2.62,Delivered
+SHP-00331,2026-01-01,Detroit,Toronto,NorthStar,Express,2026-01-06,2026-01-06,37.46,25.38,Delivered
+SHP-00332,2026-03-03,Chicago,Indianapolis,MetroCourier,Economy,2026-03-08,2026-03-09,12.47,1.84,Delivered
+SHP-00333,2026-02-08,Detroit,Chicago,MetroCourier,Express,2026-02-11,2026-02-11,25.52,15.97,Delivered
+SHP-00334,2026-02-03,Chicago,Indianapolis,ParcelOne,Express,2026-02-07,2026-02-07,33.96,19.22,Delivered
+SHP-00335,2026-03-14,Chicago,Indianapolis,NorthStar,Standard,2026-03-16,2026-03-15,37.72,5.79,Delivered
+SHP-00336,2026-02-14,Detroit,Toronto,RapidShip,Standard,2026-02-17,2026-02-17,14.05,26.8,Delivered
+SHP-00337,2026-03-14,Cleveland,Pittsburgh,MetroCourier,Express,2026-03-17,2026-03-17,25.76,17.95,Delivered
+SHP-00338,2026-02-13,Detroit,Cleveland,NorthStar,Economy,2026-02-15,2026-02-15,46.87,17.54,Delivered
+SHP-00339,2026-01-07,Indianapolis,St. Louis,MetroCourier,Express,2026-01-12,2026-01-11,26.37,18.7,Delivered
+SHP-00340,2026-02-17,Detroit,Cleveland,RapidShip,Standard,2026-02-19,2026-02-19,7.91,22.41,Delivered
+SHP-00341,2026-03-04,Cleveland,Pittsburgh,NorthStar,Economy,2026-03-05,2026-03-04,17.15,16.39,Delivered
+SHP-00342,2026-02-17,Detroit,Toronto,RapidShip,Express,2026-02-22,2026-02-22,29.56,15.26,Delivered
+SHP-00343,2026-02-05,Indianapolis,St. Louis,RapidShip,Express,2026-02-07,2026-02-07,12.18,4.24,Delivered
+SHP-00344,2026-03-11,Detroit,Cleveland,ParcelOne,Standard,2026-03-15,2026-03-15,11.93,1.31,Delivered
+SHP-00345,2026-01-23,Detroit,Cleveland,RapidShip,Standard,2026-01-27,2026-01-30,42.3,10.91,Delivered
+SHP-00346,2026-03-27,Indianapolis,St. Louis,MetroCourier,Economy,2026-03-28,2026-03-28,35.12,8.2,Delivered
+SHP-00347,2026-02-26,Cleveland,Pittsburgh,RapidShip,Economy,2026-03-01,2026-03-01,44.87,11.41,Delivered
+SHP-00348,2026-03-05,Detroit,Toronto,MetroCourier,Standard,2026-03-08,2026-03-11,39.96,15.97,Delivered
+SHP-00349,2026-01-23,Chicago,Indianapolis,ParcelOne,Standard,2026-01-28,2026-01-28,19.68,0.66,Delivered
+SHP-00350,2026-02-02,Detroit,Chicago,ParcelOne,Standard,2026-02-03,2026-02-06,6.84,7.94,Delivered
+SHP-00351,2026-02-15,Detroit,Chicago,RapidShip,Express,2026-02-18,2026-02-18,39.2,23.15,Delivered
+SHP-00352,2026-01-05,Detroit,Cleveland,MetroCourier,Economy,2026-01-07,2026-01-08,23.77,26.23,Delivered
+SHP-00353,2026-01-30,Detroit,Chicago,NorthStar,Standard,2026-02-04,2026-02-04,18.03,14.53,Delivered
+SHP-00354,2026-02-20,Detroit,Cleveland,ParcelOne,Express,2026-02-24,2026-02-24,36.19,2.89,Delivered
+SHP-00355,2026-01-12,Detroit,Cleveland,RapidShip,Express,2026-01-17,2026-01-17,27.9,24.11,Delivered
+SHP-00356,2026-02-23,Chicago,Indianapolis,MetroCourier,Express,2026-02-28,2026-02-28,42.13,27.67,Delivered
+SHP-00357,2026-03-28,Cleveland,Pittsburgh,ParcelOne,Express,2026-03-29,2026-03-29,6.13,12.36,Delivered
+SHP-00358,2026-02-11,Detroit,Chicago,NorthStar,Standard,2026-02-14,2026-02-14,8.75,22.03,Delivered
+SHP-00359,2026-03-21,Chicago,Indianapolis,MetroCourier,Standard,2026-03-23,2026-03-24,7.8,27.0,Delivered
+SHP-00360,2026-02-24,Detroit,Toronto,MetroCourier,Standard,2026-02-28,2026-02-28,30.74,27.65,Delivered
+SHP-00361,2026-01-22,Detroit,Cleveland,RapidShip,Express,2026-01-24,2026-01-26,35.57,10.81,Delivered
+SHP-00362,2026-02-21,Detroit,Chicago,ParcelOne,Economy,2026-02-22,2026-02-24,45.68,3.07,Delivered
+SHP-00363,2026-03-17,Detroit,Cleveland,MetroCourier,Express,2026-03-19,2026-03-21,13.96,16.66,Delivered
+SHP-00364,2026-03-31,Detroit,Cleveland,ParcelOne,Standard,2026-04-01,2026-04-02,28.25,1.96,Delivered
+SHP-00365,2026-03-15,Cleveland,Pittsburgh,ParcelOne,Economy,2026-03-19,2026-03-21,21.61,6.79,Delivered
+SHP-00366,2026-03-06,Indianapolis,St. Louis,NorthStar,Express,2026-03-07,2026-03-08,32.41,10.41,Delivered
+SHP-00367,2026-02-12,Cleveland,Pittsburgh,RapidShip,Express,2026-02-17,2026-02-17,44.55,27.16,Delivered
+SHP-00368,2026-01-14,Detroit,Cleveland,ParcelOne,Economy,2026-01-17,2026-01-18,23.95,1.79,Delivered
+SHP-00369,2026-03-10,Detroit,Toronto,ParcelOne,Express,2026-03-14,2026-03-14,15.66,20.55,Delivered
+SHP-00370,2026-02-22,Cleveland,Pittsburgh,RapidShip,Standard,2026-02-23,2026-02-23,20.84,7.38,Delivered
+SHP-00371,2026-03-14,Chicago,Indianapolis,ParcelOne,Economy,2026-03-16,2026-03-16,37.24,24.16,Delivered
+SHP-00372,2026-03-24,Detroit,Cleveland,ParcelOne,Standard,2026-03-25,2026-03-25,41.22,2.3,Delivered
+SHP-00373,2026-02-22,Indianapolis,St. Louis,MetroCourier,Express,2026-02-25,2026-02-25,46.75,3.17,Delivered
+SHP-00374,2026-01-27,Detroit,Chicago,NorthStar,Express,2026-01-28,2026-01-28,17.11,8.66,Delivered
+SHP-00375,2026-02-25,Detroit,Toronto,ParcelOne,Express,2026-02-26,2026-02-27,16.28,11.14,Delivered
+SHP-00376,2026-01-02,Detroit,Cleveland,ParcelOne,Standard,2026-01-07,2026-01-09,33.47,4.45,Delivered
+SHP-00377,2026-01-28,Detroit,Toronto,MetroCourier,Economy,2026-01-30,2026-01-31,9.47,24.5,Delivered
+SHP-00378,2026-03-14,Detroit,Toronto,NorthStar,Express,2026-03-18,2026-03-19,27.3,26.52,Delivered
+SHP-00379,2026-02-18,Detroit,Chicago,NorthStar,Standard,2026-02-20,2026-02-20,40.54,2.5,Delivered
+SHP-00380,2026-01-29,Cleveland,Pittsburgh,ParcelOne,Economy,2026-02-01,2026-02-02,16.1,7.5,Delivered
+SHP-00381,2026-01-06,Detroit,Toronto,RapidShip,Economy,2026-01-10,2026-01-10,28.92,26.35,Delivered
+SHP-00382,2026-02-03,Detroit,Chicago,ParcelOne,Express,2026-02-07,2026-02-07,41.48,20.92,Delivered
+SHP-00383,2026-03-09,Indianapolis,St. Louis,NorthStar,Economy,2026-03-12,2026-03-12,27.77,8.81,Delivered
+SHP-00384,2026-01-06,Detroit,Toronto,ParcelOne,Standard,2026-01-07,2026-01-07,10.72,18.42,Delivered
+SHP-00385,2026-03-26,Cleveland,Pittsburgh,NorthStar,Express,2026-03-31,2026-03-31,11.87,10.15,Delivered
+SHP-00386,2026-01-04,Detroit,Toronto,RapidShip,Express,2026-01-09,2026-01-09,47.77,5.83,Delivered
+SHP-00387,2026-01-18,Indianapolis,St. Louis,NorthStar,Standard,2026-01-22,2026-01-22,19.67,9.72,Delivered
+SHP-00388,2026-01-22,Indianapolis,St. Louis,MetroCourier,Express,2026-01-26,2026-01-26,10.98,16.28,Delivered
+SHP-00389,2026-02-06,Indianapolis,St. Louis,NorthStar,Express,2026-02-10,,17.86,21.84,In Transit
+SHP-00390,2026-02-03,Detroit,Chicago,MetroCourier,Economy,2026-02-07,2026-02-06,24.37,18.33,Delivered
+SHP-00391,2026-03-07,Cleveland,Pittsburgh,RapidShip,Economy,2026-03-08,2026-03-08,21.61,9.58,Delivered
+SHP-00392,2026-02-21,Indianapolis,St. Louis,MetroCourier,Standard,2026-02-22,2026-02-22,46.97,0.36,Delivered
+SHP-00393,2026-01-02,Detroit,Toronto,NorthStar,Economy,2026-01-07,2026-01-07,34.48,10.18,Delivered
+SHP-00394,2026-01-12,Chicago,Indianapolis,RapidShip,Economy,2026-01-15,2026-01-15,47.76,5.87,Delivered
+SHP-00395,2026-03-06,Cleveland,Pittsburgh,RapidShip,Economy,2026-03-07,2026-03-09,22.74,7.86,Delivered
+SHP-00396,2026-03-10,Detroit,Toronto,NorthStar,Standard,2026-03-11,2026-03-11,27.85,12.92,Delivered
+SHP-00397,2026-01-08,Detroit,Toronto,NorthStar,Express,2026-01-13,2026-01-15,46.3,24.25,Delivered
+SHP-00398,2026-02-28,Chicago,Indianapolis,RapidShip,Economy,2026-03-05,2026-03-05,14.2,25.46,Delivered
+SHP-00399,2026-01-01,Chicago,Indianapolis,MetroCourier,Standard,2026-01-04,2026-01-06,14.93,10.9,Delivered
+SHP-00400,2026-03-10,Indianapolis,St. Louis,MetroCourier,Economy,2026-03-15,2026-03-14,47.11,3.1,Delivered
+SHP-00401,2026-03-08,Detroit,Cleveland,ParcelOne,Economy,2026-03-10,2026-03-10,27.27,1.86,Delivered
+SHP-00402,2026-01-25,Chicago,Indianapolis,NorthStar,Express,2026-01-26,2026-01-26,15.23,23.56,Delivered
+SHP-00403,2026-02-20,Indianapolis,St. Louis,ParcelOne,Economy,2026-02-21,2026-02-22,32.46,17.58,Delivered
+SHP-00404,2026-03-13,Detroit,Toronto,MetroCourier,Standard,2026-03-14,2026-03-14,15.62,16.42,Delivered
+SHP-00405,2026-01-09,Detroit,Toronto,MetroCourier,Economy,2026-01-10,2026-01-10,25.11,4.25,Delivered
+SHP-00406,2026-03-19,Detroit,Cleveland,RapidShip,Express,2026-03-20,2026-03-20,28.45,3.84,Delivered
+SHP-00407,2026-03-23,Cleveland,Pittsburgh,RapidShip,Standard,2026-03-27,2026-03-30,28.16,17.51,Delivered
+SHP-00408,2026-03-24,Detroit,Chicago,ParcelOne,Standard,2026-03-29,2026-03-31,14.61,3.42,Delivered
+SHP-00409,2026-02-18,Detroit,Cleveland,NorthStar,Standard,2026-02-22,2026-02-22,6.86,16.95,Delivered
+SHP-00410,2026-03-05,Detroit,Cleveland,ParcelOne,Express,2026-03-07,2026-03-07,37.45,14.01,Delivered
+SHP-00411,2026-03-12,Detroit,Cleveland,ParcelOne,Standard,2026-03-15,2026-03-15,39.34,20.68,Delivered
+SHP-00412,2026-01-02,Detroit,Toronto,MetroCourier,Economy,2026-01-05,2026-01-07,45.07,22.52,Delivered
+SHP-00413,2026-03-17,Cleveland,Pittsburgh,RapidShip,Standard,2026-03-18,2026-03-18,34.81,16.94,Delivered
+SHP-00414,2026-03-09,Chicago,Indianapolis,NorthStar,Economy,2026-03-14,2026-03-14,29.73,0.99,Delivered
+SHP-00415,2026-01-20,Indianapolis,St. Louis,ParcelOne,Standard,2026-01-23,,41.5,22.49,In Transit
+SHP-00416,2026-02-12,Detroit,Cleveland,MetroCourier,Standard,2026-02-13,2026-02-14,26.62,7.02,Delivered
+SHP-00417,2026-01-03,Cleveland,Pittsburgh,ParcelOne,Express,2026-01-05,2026-01-05,19.66,26.08,Delivered
+SHP-00418,2026-03-25,Detroit,Toronto,MetroCourier,Express,2026-03-29,2026-03-29,6.24,7.0,Delivered
+SHP-00419,2026-02-18,Indianapolis,St. Louis,ParcelOne,Economy,2026-02-22,2026-02-22,38.81,1.51,Delivered
+SHP-00420,2026-03-09,Chicago,Indianapolis,ParcelOne,Economy,2026-03-12,2026-03-12,19.26,0.86,Delivered
+SHP-00421,2026-02-06,Detroit,Chicago,RapidShip,Standard,2026-02-11,2026-02-13,6.87,16.35,Delivered
+SHP-00422,2026-03-07,Detroit,Cleveland,ParcelOne,Standard,2026-03-09,2026-03-09,13.53,9.4,Delivered
+SHP-00423,2026-03-31,Indianapolis,St. Louis,NorthStar,Economy,2026-04-02,2026-04-03,23.96,4.25,Delivered
+SHP-00424,2026-01-30,Cleveland,Pittsburgh,NorthStar,Standard,2026-02-04,2026-02-04,32.1,19.72,Delivered
+SHP-00425,2026-03-16,Detroit,Toronto,NorthStar,Economy,2026-03-21,2026-03-21,18.12,15.99,Delivered
+SHP-00426,2026-01-25,Indianapolis,St. Louis,NorthStar,Economy,2026-01-27,,45.83,1.88,In Transit
+SHP-00427,2026-02-20,Indianapolis,St. Louis,MetroCourier,Economy,2026-02-22,2026-02-24,30.28,18.57,Delivered
+SHP-00428,2026-02-22,Detroit,Chicago,RapidShip,Economy,2026-02-23,2026-02-24,46.16,6.63,Delivered
+SHP-00429,2026-03-13,Cleveland,Pittsburgh,MetroCourier,Standard,2026-03-17,2026-03-17,21.24,21.92,Delivered
+SHP-00430,2026-02-01,Detroit,Cleveland,NorthStar,Economy,2026-02-03,2026-02-06,32.32,17.4,Delivered
+SHP-00431,2026-03-11,Cleveland,Pittsburgh,RapidShip,Economy,2026-03-14,2026-03-14,32.0,15.77,Delivered
+SHP-00432,2026-02-17,Detroit,Cleveland,MetroCourier,Express,2026-02-21,2026-02-21,12.71,17.07,Delivered
+SHP-00433,2026-02-27,Chicago,Indianapolis,RapidShip,Express,2026-03-04,2026-03-03,16.59,15.82,Delivered
+SHP-00434,2026-03-02,Cleveland,Pittsburgh,MetroCourier,Economy,2026-03-06,2026-03-06,38.71,2.22,Delivered
+SHP-00435,2026-02-09,Chicago,Indianapolis,NorthStar,Economy,2026-02-12,2026-02-12,38.88,3.19,Delivered
+SHP-00436,2026-01-06,Detroit,Toronto,NorthStar,Express,2026-01-08,2026-01-08,10.61,15.99,Delivered
+SHP-00437,2026-02-25,Detroit,Toronto,RapidShip,Express,2026-02-27,2026-02-27,16.1,22.05,Delivered
+SHP-00438,2026-03-08,Cleveland,Pittsburgh,MetroCourier,Express,2026-03-09,2026-03-10,30.76,9.86,Delivered
+SHP-00439,2026-01-10,Detroit,Chicago,ParcelOne,Express,2026-01-14,2026-01-14,6.34,10.61,Delivered
+SHP-00440,2026-03-17,Detroit,Toronto,ParcelOne,Economy,2026-03-22,2026-03-22,32.11,12.27,Delivered
+SHP-00441,2026-03-04,Detroit,Cleveland,RapidShip,Standard,2026-03-09,2026-03-09,42.83,11.91,Delivered
+SHP-00442,2026-01-23,Chicago,Indianapolis,NorthStar,Standard,2026-01-25,2026-01-25,13.81,6.9,Delivered
+SHP-00443,2026-03-28,Chicago,Indianapolis,ParcelOne,Economy,2026-03-29,2026-03-30,13.94,15.13,Delivered
+SHP-00444,2026-01-09,Chicago,Indianapolis,NorthStar,Standard,2026-01-13,2026-01-15,18.78,9.88,Delivered
+SHP-00445,2026-01-20,Detroit,Chicago,MetroCourier,Express,2026-01-24,2026-01-24,38.78,15.27,Delivered
+SHP-00446,2026-01-13,Detroit,Cleveland,NorthStar,Express,2026-01-14,2026-01-14,21.23,11.33,Delivered
+SHP-00447,2026-02-12,Chicago,Indianapolis,NorthStar,Standard,2026-02-13,2026-02-13,43.28,0.27,Delivered
+SHP-00448,2026-01-19,Chicago,Indianapolis,RapidShip,Standard,2026-01-23,2026-01-23,42.94,17.34,Delivered
+SHP-00449,2026-01-05,Detroit,Toronto,MetroCourier,Economy,2026-01-09,2026-01-09,26.97,3.92,Delivered
+SHP-00450,2026-03-30,Detroit,Cleveland,ParcelOne,Economy,2026-04-03,2026-04-03,30.71,22.31,Delivered
+SHP-00451,2026-03-10,Chicago,Indianapolis,MetroCourier,Standard,2026-03-13,2026-03-13,6.45,17.35,Delivered
+SHP-00452,2026-01-23,Cleveland,Pittsburgh,ParcelOne,Economy,2026-01-26,2026-01-26,22.96,9.52,Delivered
+SHP-00453,2026-02-09,Indianapolis,St. Louis,RapidShip,Standard,2026-02-10,2026-02-13,8.94,15.93,Delivered
+SHP-00454,2026-01-10,Indianapolis,St. Louis,MetroCourier,Standard,2026-01-11,2026-01-11,10.64,15.69,Delivered
+SHP-00455,2026-03-09,Detroit,Chicago,RapidShip,Express,2026-03-14,2026-03-14,45.7,4.14,Delivered
+SHP-00456,2026-03-03,Cleveland,Pittsburgh,MetroCourier,Standard,2026-03-06,2026-03-06,13.45,3.35,Delivered
+SHP-00457,2026-03-22,Detroit,Cleveland,ParcelOne,Economy,2026-03-23,2026-03-23,11.32,19.68,Delivered
+SHP-00458,2026-02-25,Indianapolis,St. Louis,MetroCourier,Standard,2026-02-28,2026-02-27,16.58,17.03,Delivered
+SHP-00459,2026-01-27,Chicago,Indianapolis,ParcelOne,Express,2026-01-29,2026-01-29,16.27,26.33,Delivered
+SHP-00460,2026-01-06,Detroit,Toronto,NorthStar,Express,2026-01-08,2026-01-08,40.23,19.04,Delivered
+SHP-00461,2026-01-09,Detroit,Toronto,NorthStar,Standard,2026-01-14,2026-01-14,43.48,26.84,Delivered
+SHP-00462,2026-01-22,Detroit,Chicago,MetroCourier,Express,2026-01-26,2026-01-26,13.52,25.23,Delivered
+SHP-00463,2026-01-19,Detroit,Toronto,ParcelOne,Standard,2026-01-24,2026-01-24,12.07,26.87,Delivered
+SHP-00464,2026-01-05,Cleveland,Pittsburgh,RapidShip,Express,2026-01-10,2026-01-10,27.14,24.88,Delivered
+SHP-00465,2026-03-05,Detroit,Cleveland,NorthStar,Express,2026-03-06,2026-03-06,19.97,12.22,Delivered
+SHP-00466,2026-03-25,Detroit,Chicago,MetroCourier,Economy,2026-03-29,2026-03-29,9.71,23.76,Delivered
+SHP-00467,2026-01-13,Indianapolis,St. Louis,ParcelOne,Economy,2026-01-15,2026-01-15,22.2,7.64,Delivered
+SHP-00468,2026-01-20,Cleveland,Pittsburgh,RapidShip,Standard,2026-01-21,2026-01-21,11.71,20.73,Delivered
+SHP-00469,2026-01-29,Cleveland,Pittsburgh,MetroCourier,Economy,2026-01-31,2026-01-31,25.43,14.48,Delivered
+SHP-00470,2026-02-01,Detroit,Cleveland,NorthStar,Express,2026-02-05,2026-02-05,22.55,7.59,Delivered
+SHP-00471,2026-03-14,Detroit,Toronto,NorthStar,Express,2026-03-18,2026-03-18,30.62,17.82,Delivered
+SHP-00472,2026-01-13,Cleveland,Pittsburgh,NorthStar,Economy,2026-01-16,2026-01-18,23.93,25.03,Delivered
+SHP-00473,2026-02-28,Detroit,Toronto,NorthStar,Standard,2026-03-04,2026-03-04,16.29,22.48,Delivered
+SHP-00474,2026-03-08,Detroit,Chicago,RapidShip,Express,2026-03-10,,47.09,15.76,In Transit
+SHP-00475,2026-03-11,Chicago,Indianapolis,ParcelOne,Standard,2026-03-14,2026-03-16,39.39,20.27,Delivered
+SHP-00476,2026-02-24,Indianapolis,St. Louis,MetroCourier,Express,2026-02-27,2026-02-28,14.43,0.69,Delivered
+SHP-00477,2026-01-06,Chicago,Indianapolis,RapidShip,Standard,2026-01-11,2026-01-11,15.34,23.6,Delivered
+SHP-00478,2026-02-09,Chicago,Indianapolis,RapidShip,Economy,2026-02-13,2026-02-15,47.02,14.4,Delivered
+SHP-00479,2026-01-25,Indianapolis,St. Louis,ParcelOne,Express,2026-01-29,2026-01-29,29.64,6.41,Delivered
+SHP-00480,2026-03-28,Detroit,Cleveland,RapidShip,Economy,2026-03-30,2026-03-30,35.42,8.64,Delivered
+SHP-00481,2026-01-10,Cleveland,Pittsburgh,NorthStar,Express,2026-01-12,2026-01-12,46.39,27.74,Delivered
+SHP-00482,2026-01-01,Detroit,Chicago,NorthStar,Standard,2026-01-04,2026-01-04,38.69,4.72,Delivered
+SHP-00483,2026-02-01,Indianapolis,St. Louis,RapidShip,Standard,2026-02-06,2026-02-09,34.69,13.15,Delivered
+SHP-00484,2026-01-19,Indianapolis,St. Louis,ParcelOne,Standard,2026-01-22,2026-01-22,13.0,24.81,Delivered
+SHP-00485,2026-03-15,Indianapolis,St. Louis,ParcelOne,Standard,2026-03-18,2026-03-18,36.99,15.24,Delivered
+SHP-00486,2026-01-29,Detroit,Toronto,NorthStar,Express,2026-02-01,2026-02-01,45.74,7.23,Delivered
+SHP-00487,2026-02-14,Detroit,Chicago,RapidShip,Economy,2026-02-17,2026-02-18,43.24,6.96,Delivered
+SHP-00488,2026-01-04,Detroit,Chicago,RapidShip,Express,2026-01-05,2026-01-05,45.19,11.96,Delivered
+SHP-00489,2026-02-22,Cleveland,Pittsburgh,ParcelOne,Express,2026-02-23,2026-02-23,30.49,7.83,Delivered
+SHP-00490,2026-03-04,Detroit,Cleveland,NorthStar,Standard,2026-03-07,2026-03-09,33.37,6.56,Delivered
+SHP-00491,2026-03-20,Detroit,Toronto,RapidShip,Economy,2026-03-25,2026-03-25,18.61,2.07,Delivered
+SHP-00492,2026-02-11,Cleveland,Pittsburgh,NorthStar,Economy,2026-02-13,2026-02-13,17.18,27.29,Delivered
+SHP-00493,2026-03-03,Indianapolis,St. Louis,ParcelOne,Express,2026-03-06,2026-03-06,13.7,23.38,Delivered
+SHP-00494,2026-01-18,Detroit,Toronto,ParcelOne,Express,2026-01-19,2026-01-20,18.58,4.09,Delivered
+SHP-00495,2026-03-14,Detroit,Cleveland,ParcelOne,Express,2026-03-18,2026-03-18,21.38,1.33,Delivered
+SHP-00496,2026-01-12,Detroit,Cleveland,RapidShip,Standard,2026-01-16,2026-01-16,23.9,20.72,Delivered
+SHP-00497,2026-02-04,Cleveland,Pittsburgh,ParcelOne,Standard,2026-02-05,2026-02-08,40.85,6.11,Delivered
+SHP-00498,2026-03-04,Cleveland,Pittsburgh,RapidShip,Economy,2026-03-08,2026-03-09,25.98,12.12,Delivered
+SHP-00499,2026-02-24,Indianapolis,St. Louis,RapidShip,Standard,2026-03-01,2026-03-01,15.91,12.6,Delivered
+SHP-00500,2026-03-13,Detroit,Chicago,RapidShip,Economy,2026-03-15,2026-03-15,23.04,23.79,Delivered
+SHP-00501,2026-01-13,Cleveland,Pittsburgh,NorthStar,Express,2026-01-16,2026-01-18,24.48,14.11,Delivered
+SHP-00502,2026-01-21,Detroit,Toronto,ParcelOne,Express,2026-01-24,2026-01-24,27.81,4.06,Delivered
+SHP-00503,2026-01-07,Cleveland,Pittsburgh,ParcelOne,Standard,2026-01-11,,25.19,13.9,In Transit
+SHP-00504,2026-02-20,Detroit,Cleveland,MetroCourier,Economy,2026-02-24,2026-02-24,38.99,14.99,Delivered
+SHP-00505,2026-03-29,Indianapolis,St. Louis,ParcelOne,Standard,2026-04-02,2026-04-02,9.25,2.73,Delivered
+SHP-00506,2026-03-30,Detroit,Cleveland,RapidShip,Express,2026-04-02,2026-04-02,15.62,6.48,Delivered
+SHP-00507,2026-03-04,Cleveland,Pittsburgh,MetroCourier,Economy,2026-03-08,2026-03-08,32.91,2.52,Delivered
+SHP-00508,2026-03-21,Detroit,Cleveland,ParcelOne,Express,2026-03-25,2026-03-26,6.37,15.2,Delivered
+SHP-00509,2026-03-12,Indianapolis,St. Louis,RapidShip,Express,2026-03-17,2026-03-17,14.17,19.24,Delivered
+SHP-00510,2026-02-15,Indianapolis,St. Louis,RapidShip,Standard,2026-02-19,2026-02-21,20.25,16.99,Delivered
+SHP-00511,2026-01-17,Detroit,Toronto,RapidShip,Standard,2026-01-18,2026-01-18,44.94,4.44,Delivered
+SHP-00512,2026-02-16,Indianapolis,St. Louis,RapidShip,Express,2026-02-19,2026-02-19,28.58,0.28,Delivered
+SHP-00513,2026-03-03,Detroit,Chicago,RapidShip,Standard,2026-03-05,2026-03-05,35.44,23.82,Delivered
+SHP-00514,2026-01-01,Detroit,Cleveland,RapidShip,Express,2026-01-03,2026-01-03,46.45,6.16,Delivered
+SHP-00515,2026-03-11,Indianapolis,St. Louis,NorthStar,Standard,2026-03-12,2026-03-14,12.27,21.59,Delivered
+SHP-00516,2026-01-17,Indianapolis,St. Louis,MetroCourier,Economy,2026-01-20,2026-01-20,46.67,5.33,Delivered
+SHP-00517,2026-02-27,Indianapolis,St. Louis,NorthStar,Express,2026-03-03,2026-03-02,33.41,21.15,Delivered
+SHP-00518,2026-02-22,Detroit,Cleveland,NorthStar,Express,2026-02-27,2026-02-27,16.66,27.8,Delivered
+SHP-00519,2026-01-07,Chicago,Indianapolis,RapidShip,Express,2026-01-10,2026-01-10,22.55,16.7,Delivered
+SHP-00520,2026-01-01,Detroit,Toronto,NorthStar,Standard,2026-01-03,2026-01-03,44.97,14.0,Delivered
+SHP-00521,2026-01-16,Indianapolis,St. Louis,NorthStar,Economy,2026-01-21,2026-01-21,44.51,17.8,Delivered
+SHP-00522,2026-03-11,Detroit,Toronto,NorthStar,Standard,2026-03-15,2026-03-15,9.5,27.08,Delivered
+SHP-00523,2026-02-07,Chicago,Indianapolis,NorthStar,Express,2026-02-09,2026-02-09,33.17,11.07,Delivered
+SHP-00524,2026-02-25,Detroit,Cleveland,NorthStar,Express,2026-03-01,2026-03-01,6.45,6.11,Delivered
+SHP-00525,2026-01-21,Detroit,Chicago,ParcelOne,Standard,2026-01-25,2026-01-26,28.51,6.87,Delivered
+SHP-00526,2026-03-08,Chicago,Indianapolis,NorthStar,Economy,2026-03-13,2026-03-16,9.73,12.35,Delivered
+SHP-00527,2026-02-25,Detroit,Chicago,RapidShip,Express,2026-03-02,2026-03-02,45.42,21.7,Delivered
+SHP-00528,2026-02-07,Cleveland,Pittsburgh,RapidShip,Express,2026-02-11,2026-02-11,22.58,25.26,Delivered
+SHP-00529,2026-03-25,Indianapolis,St. Louis,RapidShip,Standard,2026-03-28,2026-03-28,29.13,8.81,Delivered
+SHP-00530,2026-02-11,Detroit,Cleveland,ParcelOne,Standard,2026-02-12,2026-02-13,17.05,24.59,Delivered
+SHP-00531,2026-03-17,Detroit,Cleveland,ParcelOne,Economy,2026-03-22,2026-03-24,47.02,24.52,Delivered
+SHP-00532,2026-02-15,Detroit,Toronto,RapidShip,Economy,2026-02-16,2026-02-19,44.64,21.34,Delivered
+SHP-00533,2026-02-26,Detroit,Toronto,NorthStar,Economy,2026-03-02,,17.62,19.27,In Transit
+SHP-00534,2026-03-05,Detroit,Cleveland,NorthStar,Economy,2026-03-10,2026-03-09,34.27,8.09,Delivered
+SHP-00535,2026-03-23,Detroit,Chicago,RapidShip,Standard,2026-03-24,2026-03-24,30.98,24.07,Delivered
+SHP-00536,2026-02-03,Indianapolis,St. Louis,MetroCourier,Standard,2026-02-05,2026-02-05,47.5,10.22,Delivered
+SHP-00537,2026-03-11,Detroit,Toronto,MetroCourier,Economy,2026-03-16,2026-03-17,23.82,3.02,Delivered
+SHP-00538,2026-02-25,Indianapolis,St. Louis,RapidShip,Standard,2026-02-26,2026-02-27,25.19,1.86,Delivered
+SHP-00539,2026-03-13,Cleveland,Pittsburgh,MetroCourier,Express,2026-03-14,2026-03-14,22.78,18.29,Delivered
+SHP-00540,2026-03-18,Detroit,Cleveland,NorthStar,Standard,2026-03-21,2026-03-23,14.37,19.04,Delivered
+SHP-00541,2026-01-28,Detroit,Cleveland,ParcelOne,Express,2026-02-02,2026-02-04,13.39,15.72,Delivered
+SHP-00542,2026-01-12,Detroit,Chicago,RapidShip,Express,2026-01-16,2026-01-16,15.63,25.54,Delivered
+SHP-00543,2026-02-11,Detroit,Cleveland,NorthStar,Standard,2026-02-14,2026-02-13,32.39,24.37,Delivered
+SHP-00544,2026-02-28,Detroit,Chicago,NorthStar,Express,2026-03-03,2026-03-03,29.74,7.75,Delivered
+SHP-00545,2026-02-19,Detroit,Toronto,MetroCourier,Economy,2026-02-24,2026-02-24,28.47,17.57,Delivered
+SHP-00546,2026-02-18,Chicago,Indianapolis,MetroCourier,Standard,2026-02-21,2026-02-23,47.59,0.74,Delivered
+SHP-00547,2026-02-17,Cleveland,Pittsburgh,MetroCourier,Standard,2026-02-18,2026-02-18,24.41,24.26,Delivered
+SHP-00548,2026-03-17,Detroit,Toronto,MetroCourier,Economy,2026-03-22,,42.36,11.22,In Transit
+SHP-00549,2026-01-18,Chicago,Indianapolis,MetroCourier,Economy,2026-01-22,2026-01-22,27.65,25.95,Delivered
+SHP-00550,2026-02-11,Indianapolis,St. Louis,ParcelOne,Economy,2026-02-13,2026-02-13,21.15,10.98,Delivered
+SHP-00551,2026-02-10,Detroit,Chicago,MetroCourier,Express,2026-02-13,2026-02-14,26.42,6.38,Delivered
+SHP-00552,2026-03-18,Detroit,Chicago,NorthStar,Economy,2026-03-23,2026-03-25,46.34,19.3,Delivered
+SHP-00553,2026-01-08,Detroit,Toronto,MetroCourier,Economy,2026-01-13,2026-01-13,43.18,11.87,Delivered
+SHP-00554,2026-03-12,Detroit,Chicago,MetroCourier,Economy,2026-03-14,2026-03-14,20.45,11.26,Delivered
+SHP-00555,2026-01-11,Indianapolis,St. Louis,ParcelOne,Standard,2026-01-14,2026-01-14,28.58,21.93,Delivered
+SHP-00556,2026-01-07,Chicago,Indianapolis,MetroCourier,Express,2026-01-10,2026-01-10,12.6,10.78,Delivered
+SHP-00557,2026-02-22,Chicago,Indianapolis,RapidShip,Express,2026-02-24,2026-02-24,24.81,16.77,Delivered
+SHP-00558,2026-02-27,Detroit,Cleveland,MetroCourier,Express,2026-03-04,2026-03-04,34.55,9.91,Delivered
+SHP-00559,2026-01-10,Detroit,Toronto,ParcelOne,Economy,2026-01-12,2026-01-12,11.75,10.46,Delivered
+SHP-00560,2026-03-29,Detroit,Toronto,NorthStar,Express,2026-04-02,2026-04-02,27.36,6.23,Delivered
+SHP-00561,2026-03-09,Indianapolis,St. Louis,MetroCourier,Standard,2026-03-12,2026-03-12,16.9,27.43,Delivered
+SHP-00562,2026-01-08,Indianapolis,St. Louis,ParcelOne,Standard,2026-01-11,,13.64,10.11,In Transit
+SHP-00563,2026-03-03,Detroit,Toronto,NorthStar,Express,2026-03-08,2026-03-08,47.59,13.57,Delivered
+SHP-00564,2026-02-09,Cleveland,Pittsburgh,RapidShip,Express,2026-02-11,2026-02-11,46.21,2.51,Delivered
+SHP-00565,2026-02-18,Detroit,Chicago,NorthStar,Express,2026-02-22,2026-02-22,41.6,23.81,Delivered
+SHP-00566,2026-01-28,Detroit,Toronto,NorthStar,Express,2026-02-02,2026-02-02,8.18,9.67,Delivered
+SHP-00567,2026-03-29,Detroit,Chicago,RapidShip,Express,2026-04-01,2026-04-01,36.34,27.22,Delivered
+SHP-00568,2026-02-01,Indianapolis,St. Louis,NorthStar,Economy,2026-02-04,2026-02-05,47.53,21.71,Delivered
+SHP-00569,2026-01-31,Indianapolis,St. Louis,ParcelOne,Standard,2026-02-02,2026-02-01,36.07,22.79,Delivered
+SHP-00570,2026-01-02,Detroit,Chicago,MetroCourier,Economy,2026-01-06,2026-01-06,45.04,25.61,Delivered
+SHP-00571,2026-01-14,Chicago,Indianapolis,ParcelOne,Economy,2026-01-16,2026-01-15,24.76,23.41,Delivered
+SHP-00572,2026-01-04,Indianapolis,St. Louis,MetroCourier,Economy,2026-01-09,2026-01-09,27.28,23.34,Delivered
+SHP-00573,2026-01-04,Detroit,Toronto,NorthStar,Express,2026-01-08,2026-01-08,29.33,15.16,Delivered
+SHP-00574,2026-01-21,Detroit,Toronto,MetroCourier,Standard,2026-01-26,2026-01-28,15.43,11.1,Delivered
+SHP-00575,2026-02-08,Detroit,Cleveland,RapidShip,Economy,2026-02-10,2026-02-10,8.77,23.51,Delivered
+SHP-00576,2026-03-25,Indianapolis,St. Louis,NorthStar,Standard,2026-03-26,2026-03-27,18.99,3.0,Delivered
+SHP-00577,2026-03-05,Detroit,Cleveland,NorthStar,Economy,2026-03-06,2026-03-06,44.64,1.91,Delivered
+SHP-00578,2026-01-21,Detroit,Chicago,MetroCourier,Express,2026-01-22,2026-01-22,14.61,6.62,Delivered
+SHP-00579,2026-02-11,Chicago,Indianapolis,MetroCourier,Express,2026-02-16,2026-02-17,12.89,10.8,Delivered
+SHP-00580,2026-02-15,Indianapolis,St. Louis,NorthStar,Standard,2026-02-17,2026-02-17,11.97,25.16,Delivered
+SHP-00581,2026-01-09,Detroit,Cleveland,NorthStar,Standard,2026-01-12,2026-01-13,21.14,0.61,Delivered
+SHP-00582,2026-01-18,Detroit,Toronto,RapidShip,Standard,2026-01-22,2026-01-22,38.83,21.02,Delivered
+SHP-00583,2026-02-12,Cleveland,Pittsburgh,MetroCourier,Express,2026-02-16,2026-02-16,32.93,9.92,Delivered
+SHP-00584,2026-03-21,Detroit,Toronto,ParcelOne,Economy,2026-03-22,2026-03-22,25.69,13.1,Delivered
+SHP-00585,2026-02-27,Cleveland,Pittsburgh,NorthStar,Standard,2026-02-28,2026-03-01,29.5,25.94,Delivered
+SHP-00586,2026-01-07,Detroit,Toronto,MetroCourier,Express,2026-01-09,2026-01-09,28.87,5.91,Delivered
+SHP-00587,2026-03-20,Cleveland,Pittsburgh,MetroCourier,Standard,2026-03-25,2026-03-25,28.24,8.75,Delivered
+SHP-00588,2026-01-20,Detroit,Toronto,ParcelOne,Standard,2026-01-24,2026-01-24,31.45,12.99,Delivered
+SHP-00589,2026-01-24,Detroit,Toronto,RapidShip,Economy,2026-01-27,2026-01-27,24.36,4.75,Delivered
+SHP-00590,2026-01-24,Indianapolis,St. Louis,NorthStar,Standard,2026-01-28,2026-01-28,12.04,10.85,Delivered
+SHP-00591,2026-03-24,Detroit,Cleveland,NorthStar,Standard,2026-03-26,2026-03-26,36.17,5.11,Delivered
+SHP-00592,2026-02-14,Indianapolis,St. Louis,RapidShip,Standard,2026-02-16,2026-02-16,45.53,10.77,Delivered
+SHP-00593,2026-03-14,Detroit,Cleveland,ParcelOne,Economy,2026-03-18,2026-03-18,40.61,0.95,Delivered
+SHP-00594,2026-03-19,Detroit,Toronto,RapidShip,Express,2026-03-24,2026-03-24,44.09,9.65,Delivered
+SHP-00595,2026-02-13,Detroit,Chicago,ParcelOne,Standard,2026-02-18,2026-02-20,20.31,22.78,Delivered
+SHP-00596,2026-01-09,Cleveland,Pittsburgh,NorthStar,Standard,2026-01-10,2026-01-10,14.64,14.11,Delivered
+SHP-00597,2026-02-02,Indianapolis,St. Louis,RapidShip,Economy,2026-02-06,2026-02-06,17.43,11.75,Delivered
+SHP-00598,2026-03-12,Indianapolis,St. Louis,NorthStar,Express,2026-03-14,2026-03-14,31.15,5.97,Delivered
+SHP-00599,2026-03-05,Indianapolis,St. Louis,RapidShip,Standard,2026-03-06,,46.77,9.94,In Transit
+SHP-00600,2026-03-20,Detroit,Chicago,RapidShip,Express,2026-03-21,2026-03-23,40.33,12.29,Delivered
+SHP-00601,2026-02-04,Chicago,Indianapolis,MetroCourier,Standard,2026-02-06,2026-02-06,29.36,7.92,Delivered
+SHP-00602,2026-01-07,Cleveland,Pittsburgh,ParcelOne,Express,2026-01-09,2026-01-09,20.65,27.3,Delivered
+SHP-00603,2026-02-09,Cleveland,Pittsburgh,NorthStar,Standard,2026-02-11,2026-02-11,35.14,22.67,Delivered
+SHP-00604,2026-02-03,Indianapolis,St. Louis,RapidShip,Express,2026-02-06,2026-02-06,14.04,16.87,Delivered
+SHP-00605,2026-02-07,Detroit,Toronto,MetroCourier,Economy,2026-02-11,2026-02-11,36.88,3.46,Delivered
+SHP-00606,2026-01-15,Detroit,Cleveland,NorthStar,Economy,2026-01-17,2026-01-17,29.84,12.7,Delivered
+SHP-00607,2026-03-23,Detroit,Chicago,ParcelOne,Economy,2026-03-25,,16.1,3.44,In Transit
+SHP-00608,2026-01-25,Indianapolis,St. Louis,ParcelOne,Express,2026-01-26,2026-01-26,7.88,16.71,Delivered
+SHP-00609,2026-02-17,Indianapolis,St. Louis,RapidShip,Express,2026-02-18,2026-02-18,27.92,1.15,Delivered
+SHP-00610,2026-02-05,Detroit,Toronto,RapidShip,Express,2026-02-07,2026-02-07,46.51,12.02,Delivered
+SHP-00611,2026-03-15,Detroit,Toronto,RapidShip,Standard,2026-03-16,2026-03-16,25.15,26.0,Delivered
+SHP-00612,2026-02-12,Detroit,Toronto,MetroCourier,Economy,2026-02-17,2026-02-17,19.12,17.11,Delivered
+SHP-00613,2026-02-07,Indianapolis,St. Louis,MetroCourier,Express,2026-02-11,2026-02-11,18.91,22.56,Delivered
+SHP-00614,2026-02-17,Detroit,Cleveland,NorthStar,Economy,2026-02-22,2026-02-22,15.04,25.77,Delivered
+SHP-00615,2026-03-12,Chicago,Indianapolis,NorthStar,Standard,2026-03-14,2026-03-15,25.2,25.32,Delivered
+SHP-00616,2026-03-01,Detroit,Chicago,ParcelOne,Express,2026-03-04,2026-03-04,10.28,1.68,Delivered
+SHP-00617,2026-03-17,Indianapolis,St. Louis,ParcelOne,Economy,2026-03-19,2026-03-19,25.07,3.03,Delivered
+SHP-00618,2026-01-25,Detroit,Cleveland,MetroCourier,Express,2026-01-29,2026-01-30,47.35,0.65,Delivered
+SHP-00619,2026-02-21,Detroit,Chicago,RapidShip,Express,2026-02-22,2026-02-22,34.83,22.25,Delivered
+SHP-00620,2026-01-15,Detroit,Toronto,NorthStar,Standard,2026-01-16,,34.91,10.89,In Transit
+SHP-00621,2026-01-08,Indianapolis,St. Louis,NorthStar,Economy,2026-01-12,2026-01-12,45.37,14.64,Delivered
+SHP-00622,2026-02-02,Chicago,Indianapolis,RapidShip,Standard,2026-02-05,2026-02-05,28.83,16.58,Delivered
+SHP-00623,2026-03-19,Chicago,Indianapolis,RapidShip,Economy,2026-03-24,2026-03-24,44.38,6.2,Delivered
+SHP-00624,2026-03-03,Detroit,Toronto,RapidShip,Standard,2026-03-04,2026-03-07,10.2,15.82,Delivered
+SHP-00625,2026-02-18,Detroit,Chicago,RapidShip,Express,2026-02-23,2026-02-23,8.88,12.12,Delivered
+SHP-00626,2026-01-18,Cleveland,Pittsburgh,ParcelOne,Standard,2026-01-20,2026-01-20,32.67,23.64,Delivered
+SHP-00627,2026-03-16,Detroit,Cleveland,RapidShip,Express,2026-03-21,2026-03-23,18.89,23.24,Delivered
+SHP-00628,2026-03-09,Indianapolis,St. Louis,MetroCourier,Express,2026-03-12,2026-03-12,18.65,13.16,Delivered
+SHP-00629,2026-02-10,Detroit,Chicago,NorthStar,Express,2026-02-14,2026-02-14,9.67,23.99,Delivered
+SHP-00630,2026-02-13,Detroit,Cleveland,MetroCourier,Economy,2026-02-16,2026-02-16,41.69,14.41,Delivered
+SHP-00631,2026-01-23,Chicago,Indianapolis,MetroCourier,Express,2026-01-27,2026-01-27,29.85,20.21,Delivered
+SHP-00632,2026-01-20,Indianapolis,St. Louis,ParcelOne,Economy,2026-01-21,2026-01-21,24.9,19.16,Delivered
+SHP-00633,2026-03-30,Chicago,Indianapolis,RapidShip,Economy,2026-04-03,2026-04-03,15.2,15.85,Delivered
+SHP-00634,2026-01-05,Detroit,Toronto,ParcelOne,Standard,2026-01-06,2026-01-06,6.49,25.65,Delivered
+SHP-00635,2026-02-23,Detroit,Toronto,RapidShip,Express,2026-02-25,2026-02-25,32.93,25.48,Delivered
+SHP-00636,2026-01-25,Detroit,Chicago,NorthStar,Express,2026-01-28,2026-01-28,35.93,3.47,Delivered
+SHP-00637,2026-03-12,Detroit,Chicago,RapidShip,Express,2026-03-16,2026-03-16,19.28,11.36,Delivered
+SHP-00638,2026-03-08,Indianapolis,St. Louis,NorthStar,Economy,2026-03-13,2026-03-13,47.45,6.58,Delivered
+SHP-00639,2026-02-21,Detroit,Toronto,MetroCourier,Standard,2026-02-23,2026-02-23,46.6,18.39,Delivered
+SHP-00640,2026-02-28,Detroit,Toronto,ParcelOne,Express,2026-03-02,2026-03-02,44.8,3.78,Delivered
+SHP-00641,2026-01-20,Indianapolis,St. Louis,RapidShip,Economy,2026-01-23,2026-01-23,18.31,17.81,Delivered
+SHP-00642,2026-01-25,Detroit,Chicago,RapidShip,Express,2026-01-26,2026-01-29,9.55,24.34,Delivered
+SHP-00643,2026-01-07,Detroit,Chicago,MetroCourier,Standard,2026-01-09,2026-01-09,39.97,18.71,Delivered
+SHP-00644,2026-01-03,Chicago,Indianapolis,MetroCourier,Express,2026-01-05,2026-01-05,37.2,15.23,Delivered
+SHP-00645,2026-01-06,Detroit,Cleveland,RapidShip,Standard,2026-01-11,2026-01-11,40.03,9.2,Delivered
+SHP-00646,2026-01-19,Detroit,Chicago,RapidShip,Standard,2026-01-23,2026-01-23,12.79,19.52,Delivered
+SHP-00647,2026-01-02,Detroit,Cleveland,ParcelOne,Express,2026-01-07,2026-01-08,15.55,8.99,Delivered
+SHP-00648,2026-01-27,Detroit,Toronto,ParcelOne,Express,2026-01-31,2026-01-31,19.0,0.38,Delivered
+SHP-00649,2026-01-15,Detroit,Toronto,NorthStar,Standard,2026-01-19,2026-01-19,17.26,22.75,Delivered
+SHP-00650,2026-03-01,Chicago,Indianapolis,MetroCourier,Economy,2026-03-04,2026-03-05,23.47,19.09,Delivered
